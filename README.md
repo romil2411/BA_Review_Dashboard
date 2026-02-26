@@ -1,8 +1,9 @@
 **Project Overview**
 This project provides a detailed analysis of customer feedback for British Airways, covering reviews from March 2016 to October 2023. By visualizing key performance indicators (KPIs) such as cabin service, food, and seat comfort, this dashboard identifies trends in passenger satisfaction across different aircraft types and global regions.
 
-**🚀 Live Interactive Dashboard**
-View Live Dashboard on Tableau Public [(https://public.tableau.com/views/BritishAirwaysReview_17721035824730/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)]
+**🚀 Live Interactive Dashboard:**
+
+[👉 Click here to interact with the British Airways Dashboard](https://public.tableau.com/views/BritishAirwaysReview_17721035824730/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
 **Key Insights from the Data**
 * **Overall Satisfaction:** The airline maintains an Average Rating of 4.2, though specific service areas like Entertainment (1.4) and Food & Beverages (2.4) indicate significant room for improvement.
